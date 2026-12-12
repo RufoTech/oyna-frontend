@@ -1,6 +1,6 @@
 import { Fragment, useEffect, useState } from "react";
 import { siteConfig } from "../config";
-import { inline, renderBlock } from "./PrivacyPage";
+import { renderBlock } from "./PrivacyPage";
 import type { Lang } from "./privacyContent";
 import { legalDocs, type LegalDocKey } from "./legalDocs";
 
@@ -80,7 +80,7 @@ export function LegalDocPage({ doc, basePath }: { doc: LegalDocKey; basePath: st
             <strong>{t.controllerLabel}</strong> {t.controllerValue}
             <br />
             <strong>{t.contactLabel}</strong>{" "}
-            {inline("{email} · [alakbarlirufat@gmail.com](mailto:alakbarlirufat@gmail.com)", email)}
+            <a href={`mailto:${email}`}>{email}</a>
           </p>
           {t.blocks.slice(1).map((b, i) => (
             <Fragment key={i + 1}>{renderBlock(b, i + 1, email)}</Fragment>

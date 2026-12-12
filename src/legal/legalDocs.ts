@@ -1,4 +1,4 @@
-import type { Block, Lang } from "./privacyContent";
+import type { Block, Lang } from "./privacyContent.ts";
 
 export interface LegalDocText {
   htmlLang: string;
@@ -30,8 +30,6 @@ const common = {
   en: { htmlLang: "en", homeAria: "Oyna — home", logoAlt: "Oyna logo", back: "← Home", eyebrow: "Oyna · Legal", controllerLabel: "Operator:", contactLabel: "Contact:", footer: "© 2026 Oyna. All rights reserved." },
   ru: { htmlLang: "ru", homeAria: "Oyna — главная", logoAlt: "Логотип Oyna", back: "← Главная", eyebrow: "Oyna · Правовая информация", controllerLabel: "Оператор:", contactLabel: "Контакты:", footer: "© 2026 Oyna. Все права защищены." },
 } as const;
-
-const OWNER_MAIL = "[alakbarlirufat@gmail.com](mailto:alakbarlirufat@gmail.com)";
 
 export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
   terms: {
@@ -87,7 +85,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "11. Tətbiq olunan hüquq" },
         { p: "Bu Şərtlərə Azərbaycan Respublikasının qanunvericiliyi tətbiq olunur. Mübahisələr əvvəlcə danışıqlar yolu ilə, razılıq əldə olunmadıqda Azərbaycan Respublikasının səlahiyyətli məhkəmələrində həll edilir. Qanunla nəzərdə tutulmuş istehlakçı hüquqlarınız saxlanılır." },
         { h2: "12. Əlaqə" },
-        { ul: ["E-poçt: {email}", "E-poçt: " + OWNER_MAIL, "Məxfilik: [Məxfilik Siyasəti](/privacy/) · Məlumatların silinməsi: [Təlimat](/data-deletion/)"] },
+        { ul: ["E-poçt: {email}", "Məxfilik: [Məxfilik Siyasəti](/privacy/) · Məlumatların silinməsi: [Təlimat](/data-deletion/)"] },
       ],
     },
     en: {
@@ -142,7 +140,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "11. Governing law" },
         { p: "These Terms are governed by the laws of the Republic of Azerbaijan. Disputes are first resolved by negotiation and, failing agreement, in the competent courts of the Republic of Azerbaijan. Your statutory consumer rights are not affected." },
         { h2: "12. Contact" },
-        { ul: ["Email: {email}", "Email: " + OWNER_MAIL, "See also: [Privacy Policy](/privacy/?lang=en) · [Data deletion instructions](/data-deletion/?lang=en)"] },
+        { ul: ["Email: {email}", "See also: [Privacy Policy](/privacy/?lang=en) · [Data deletion instructions](/data-deletion/?lang=en)"] },
       ],
     },
     ru: {
@@ -197,7 +195,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "11. Применимое право" },
         { p: "К настоящим Условиям применяется законодательство Азербайджанской Республики. Споры решаются сначала путём переговоров, а при недостижении согласия — в компетентных судах Азербайджанской Республики. Ваши установленные законом права потребителя сохраняются." },
         { h2: "12. Контакты" },
-        { ul: ["E-mail: {email}", "E-mail: " + OWNER_MAIL, "См. также: [Политика конфиденциальности](/privacy/?lang=ru) · [Удаление данных](/data-deletion/?lang=ru)"] },
+        { ul: ["E-mail: {email}", "См. также: [Политика конфиденциальности](/privacy/?lang=ru) · [Удаление данных](/data-deletion/?lang=ru)"] },
       ],
     },
   },
@@ -218,7 +216,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
           "Hesab dərhal silinir; əlaqəli şəxsi məlumatlarınız (rezervasiyalar, rəylər, sevimlilər, cihaz tokenləri və s.) silinir və ya anonimləşdirilir.",
         ] },
         { h2: "Seçim 2 — E-poçt ilə sorğu" },
-        { p: "Tətbiqə girişiniz yoxdursa və ya Facebook, Instagram, WhatsApp vasitəsilə bizə çatmış məlumatlarınızın silinməsini istəyirsinizsə, {email} və ya " + OWNER_MAIL + " ünvanına **«Hesabımı sil»** mövzusu ilə yazın." },
+        { p: "Tətbiqə girişiniz yoxdursa və ya Facebook, Instagram, WhatsApp vasitəsilə bizə çatmış məlumatlarınızın silinməsini istəyirsinizsə, {email} ünvanına **«Hesabımı sil»** mövzusu ilə yazın." },
         { ul: [
           "Mesajda qeydiyyatda istifadə etdiyiniz **e-poçt ünvanını** və/və ya **telefon nömrənizi** (WhatsApp) göstərin ki, sizi müəyyən edə bilək.",
           "Şəxsiyyətinizi təsdiqləmək üçün sizdən əlavə məlumat istəyə bilərik.",
@@ -241,7 +239,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "Facebook / Instagram / WhatsApp ilə bağlı məlumatlar" },
         { p: "Oyna-nı Facebook, Instagram və ya WhatsApp hesabınızla əlaqələndirmisinizsə və ya bu kanallar vasitəsilə bizə mesaj göndərmisinizsə, yuxarıdakı Seçim 2 ilə həmin məlumatların silinməsini tələb edə bilərsiniz. Əlavə olaraq Facebook-da **Parametrlər → Tətbiqlər və vebsaytlar** bölməsindən Oyna-nı silsəniz, Meta-nın bizimlə paylaşdığı giriş icazəsi ləğv olunur." },
         { h2: "Əlaqə" },
-        { ul: ["E-poçt: {email}", "E-poçt: " + OWNER_MAIL, "Ətraflı: [Məxfilik Siyasəti](/privacy/) · [İstifadə Şərtləri](/terms/)"] },
+        { ul: ["E-poçt: {email}", "Ətraflı: [Məxfilik Siyasəti](/privacy/) · [İstifadə Şərtləri](/terms/)"] },
       ],
     },
     en: {
@@ -260,7 +258,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
           "The account is deleted immediately; your related personal data (reservations, reviews, favorites, device tokens, etc.) is deleted or anonymized.",
         ] },
         { h2: "Option 2 — Request by email" },
-        { p: "If you cannot access the app, or want data that reached us through Facebook, Instagram or WhatsApp deleted, email {email} or " + OWNER_MAIL + " with the subject **\"Delete my account\"**." },
+        { p: "If you cannot access the app, or want data that reached us through Facebook, Instagram or WhatsApp deleted, email {email} with the subject **\"Delete my account\"**." },
         { ul: [
           "State the **email address** you registered with and/or your **phone number** (WhatsApp) so that we can identify you.",
           "We may ask for additional information to verify your identity.",
@@ -283,7 +281,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "Data related to Facebook / Instagram / WhatsApp" },
         { p: "If you connected Oyna with your Facebook, Instagram or WhatsApp account, or messaged us through these channels, you can request deletion of that data using Option 2 above. In addition, if you remove Oyna in Facebook under **Settings → Apps and Websites**, the sign-in permission Meta shares with us is revoked." },
         { h2: "Contact" },
-        { ul: ["Email: {email}", "Email: " + OWNER_MAIL, "See also: [Privacy Policy](/privacy/?lang=en) · [Terms of Service](/terms/?lang=en)"] },
+        { ul: ["Email: {email}", "See also: [Privacy Policy](/privacy/?lang=en) · [Terms of Service](/terms/?lang=en)"] },
       ],
     },
     ru: {
@@ -302,7 +300,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
           "Аккаунт удаляется сразу; связанные личные данные (бронирования, отзывы, избранное, токены устройств и т. д.) удаляются или обезличиваются.",
         ] },
         { h2: "Вариант 2 — запрос по e-mail" },
-        { p: "Если у вас нет доступа к приложению или вы хотите удалить данные, полученные через Facebook, Instagram или WhatsApp, напишите на {email} или " + OWNER_MAIL + " с темой **«Удалить мой аккаунт»**." },
+        { p: "Если у вас нет доступа к приложению или вы хотите удалить данные, полученные через Facebook, Instagram или WhatsApp, напишите на {email} с темой **«Удалить мой аккаунт»**." },
         { ul: [
           "Укажите **e-mail**, с которым вы регистрировались, и/или **номер телефона** (WhatsApp), чтобы мы могли вас идентифицировать.",
           "Для подтверждения личности мы можем запросить дополнительную информацию.",
@@ -325,7 +323,7 @@ export const legalDocs: Record<LegalDocKey, Record<Lang, LegalDocText>> = {
         { h2: "Данные, связанные с Facebook / Instagram / WhatsApp" },
         { p: "Если вы связали Oyna с аккаунтом Facebook, Instagram или WhatsApp либо писали нам через эти каналы, вы можете потребовать удаления этих данных по Варианту 2. Кроме того, если вы удалите Oyna в Facebook в разделе **Настройки → Приложения и сайты**, разрешение на вход, которое Meta передаёт нам, будет отозвано." },
         { h2: "Контакты" },
-        { ul: ["E-mail: {email}", "E-mail: " + OWNER_MAIL, "См. также: [Политика конфиденциальности](/privacy/?lang=ru) · [Условия использования](/terms/?lang=ru)"] },
+        { ul: ["E-mail: {email}", "См. также: [Политика конфиденциальности](/privacy/?lang=ru) · [Условия использования](/terms/?lang=ru)"] },
       ],
     },
   },
