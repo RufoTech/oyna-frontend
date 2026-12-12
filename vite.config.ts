@@ -11,6 +11,8 @@ export default defineConfig({
         main: resolve(__dirname, 'index.html'),
         privacy: resolve(__dirname, 'privacy/index.html'),
         'privacy-admin': resolve(__dirname, 'privacy-admin/index.html'),
+        terms: resolve(__dirname, 'terms/index.html'),
+        'data-deletion': resolve(__dirname, 'data-deletion/index.html'),
         gallery: resolve(__dirname, 'gallery/index.html'),
       },
     },

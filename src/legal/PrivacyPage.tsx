@@ -14,7 +14,7 @@ function langHref(lang: Lang) {
 }
 
 /** Renders **bold**, {email} and [text](url) inline markup. */
-function inline(text: string, email: string): ReactNode[] {
+export function inline(text: string, email: string): ReactNode[] {
   const re = /\*\*(.+?)\*\*|\{email\}|\[([^\]]+)\]\(([^)]+)\)/g;
   const out: ReactNode[] = [];
   let last = 0;
@@ -41,7 +41,7 @@ function inline(text: string, email: string): ReactNode[] {
   return out;
 }
 
-function renderBlock(b: Block, i: number, email: string) {
+export function renderBlock(b: Block, i: number, email: string) {
   if ("h2" in b) return <h2 key={i}>{b.h2}</h2>;
   if ("h3" in b) return <h3 key={i}>{b.h3}</h3>;
   if ("p" in b) return <p key={i}>{inline(b.p, email)}</p>;

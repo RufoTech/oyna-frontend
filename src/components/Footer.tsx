@@ -78,6 +78,12 @@ export function Footer() {
               <li>
                 <a href="/privacy/">Məxfilik siyasəti</a>
               </li>
+              <li>
+                <a href="/terms/">İstifadə şərtləri</a>
+              </li>
+              <li>
+                <a href="/data-deletion/">Məlumatların silinməsi</a>
+              </li>
             </ul>
           </div>
         </div>
